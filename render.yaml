@@ -1,0 +1,22 @@
+# Render Blueprint — deploys the backend API from the /backend folder.
+# On Render: New + > Blueprint > pick this repo. Then fill in the env vars marked sync:false.
+services:
+  - type: web
+    name: social-api
+    runtime: node
+    rootDir: backend
+    plan: free
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGO_URI
+        sync: false
+      - key: CLIENT_ORIGIN
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: JWT_EXPIRES_IN
+        value: 7d
