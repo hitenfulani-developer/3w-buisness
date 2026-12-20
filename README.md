@@ -8,7 +8,9 @@ A small social feed inspired by the **Social** page of the TaskPlanet app. Users
 | Backend | Node.js + Express, JWT auth, Multer | [`backend/`](backend) | Render |
 | Database | MongoDB + Mongoose (2 collections: `users`, `posts`) | — | MongoDB Atlas |
 
-**Live demo:** _frontend URL here_ · **API:** _backend URL here_
+**Live demo:** https://3w-buisness.vercel.app · **API:** https://threew-buisness.onrender.com/api/health
+
+> The backend runs on Render's free tier and sleeps when idle, so the first request may take ~50 s to wake it up.
 
 ---
 
